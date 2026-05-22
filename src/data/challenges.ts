@@ -6,6 +6,7 @@ export interface Challenge {
   question: string
   answers: string[]
   correctIndex: number
+  keywords?: string[]
 }
 
 export const CHALLENGES: Challenge[] = [
@@ -49,6 +50,7 @@ export const CHALLENGES: Challenge[] = [
     question: 'Which ERC standard defines Non-Fungible Tokens on Ethereum?',
     answers: ['ERC-20', 'ERC-721', 'ERC-1155', 'ERC-4626'],
     correctIndex: 1,
+    keywords: ['erc20'],
   },
   {
     id: 5,
